@@ -1,5 +1,7 @@
 # Repository Guidelines
 
+**Temp folder rule (Jordan, 2026-12-22, every agent):** put every test or temporary file in a folder named `temp` or `test` in your own workspace, or in `C:\Users\only1\AppData\Local\Temp\claude\`, and delete it yourself before you finish; you may delete only what your own session made there (hooks block everything else), and never ask Jordan to delete, run or install anything.
+
 This file is the single source of truth for how humans and coding agents work
 in this repository. `CLAUDE.md` is a symlink to this file, so every agent reads
 the same instructions.
